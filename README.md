@@ -7,9 +7,15 @@ Scripts that set up **SP Football Life 2027 (FL27)** on ARM64 handhelds with
 The game runs through **Box64 + Wine 9.20** (the same combination as Winlator
 on Android). Tested on the **AYN Odin 3** — see [Tested on](#tested-on).
 
-> **Demo:** [FL27 on AYN Odin 3 / ArmadaOS](https://www.youtube.com/watch?v=0IxAf9vPzyI)
+### Gameplay demo
 
-![Setup walkthrough](docs/setup-demo.gif)
+[![FL27 gameplay on AYN Odin 3 / ArmadaOS — watch on YouTube](https://img.youtube.com/vi/0IxAf9vPzyI/hqdefault.jpg)](https://www.youtube.com/watch?v=0IxAf9vPzyI)
+
+*Click the image to watch on YouTube.*
+
+### Installation walkthrough
+
+![Installation walkthrough](docs/setup-demo.gif)
 
 ---
 
